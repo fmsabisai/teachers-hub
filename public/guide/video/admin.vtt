@@ -1,25 +1,25 @@
 WEBVTT
 
-00:02.800 --> 00:12.832
+00:02.800 --> 00:11.000
 Open Administration. Only the administrator sees this tab. New teachers are at the top of the list.
 
-00:12.832 --> 00:21.565
+00:11.000 --> 00:18.390
 Check the name and the email address, then press Approve. The teacher can start at once.
 
-00:21.565 --> 00:30.672
+00:18.390 --> 00:26.026
 Close account shuts a teacher out without deleting any work. You can open the account again later.
 
-00:30.672 --> 00:35.981
+00:26.026 --> 00:30.684
 Open AI connections to switch on the writing help.
 
-00:35.981 --> 00:45.603
+00:30.684 --> 00:39.057
 Get a key from the maker of the AI and paste it here. It is kept on the server, and nobody can read it again.
 
-00:45.603 --> 00:52.071
+00:39.057 --> 00:44.610
 Press Connect. The key is tested before it is saved.
 
-00:52.071 --> 01:03.213
+00:44.610 --> 00:53.736
 Connected. One service is enough, and Gemini has a free allowance. ChatGPT and Claude are optional.
 
-01:03.213 --> 01:11.970
+00:53.736 --> 01:01.383
 Set how many AI requests each teacher may make in a day. This keeps the cost under control.

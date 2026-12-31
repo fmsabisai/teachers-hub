@@ -1,8 +1,8 @@
 """Makes the guide videos (MP4 with a spoken text and captions) and the animated pictures (GIF) from the filmed steps.
-python tools/guide/video.py <guide> ...   Needs Pillow, OpenCV, NumPy, imageio-ffmpeg and a Windows voice."""
+python tools/guide/video.py <guide> ...   Needs Pillow, OpenCV, NumPy, imageio-ffmpeg and the recordings in tools/guide/voice."""
 import json, os, re, subprocess, sys, wave, cv2, numpy as np, imageio_ffmpeg
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-SRC, OUT, FF = 'tests/shots/guide', 'public/guide', imageio_ffmpeg.get_ffmpeg_exe(); T = json.load(open('tools/guide/topics.json', encoding='utf-8')); W, H, FPS = 1920, 1080, 25
+SRC, OUT, FF = 'tests/shots/guide', 'public/guide', imageio_ffmpeg.get_ffmpeg_exe(); T = json.load(open('tools/guide/topics.json', encoding='utf-8')); W, H, FPS = 1920, 1080, 25; VOICE, RATE = 'tools/guide/voice', 44100
 SW, SH, SX, SY = 1504, 846, 208, 48
 def font(n, s, w):
     f = ImageFont.truetype(f'public/fonts/{n}-latin-wght-normal.woff2', s); f.set_variation_by_axes([w]); return f
@@ -35,25 +35,25 @@ def frame(c, n, of, text):
     for i in range(of): a = SX + i * (SW + 8) / of; d.rounded_rectangle([a, 1058, a + (SW + 8) / of - 8, 1065], 3, fill='#FFFFFF' if i < n else tuple(int(v * .55 + 40) for v in rgb(c)))
     return np.asarray(im)[:, :, ::-1].copy()
 def speak(G):
-    """One WAV for each sentence, with the voice of Windows."""
-    say = lambda t: re.sub(r'\bNIED\b', 'N I E D', t.replace('teachers-hub-na.web.app', 'teachers hub, N A, dot web dot app').replace('PDF', 'P D F')); d = f'{SRC}/voice'; os.makedirs(d, exist_ok=True); J = [{'f': os.path.abspath(f'{d}/{G["id"]}-{i}.wav'), 't': say(s['say'])} for i, s in enumerate(G['steps'])]; json.dump(J, open(f'{d}/{G["id"]}.json', 'w', encoding='utf-8'))
-    subprocess.run(['powershell', '-NoProfile', '-Command', f"Add-Type -AssemblyName System.Speech; $s = New-Object System.Speech.Synthesis.SpeechSynthesizer; $s.SelectVoice('Microsoft Hazel Desktop'); $s.Rate = 0; $o = New-Object System.Speech.AudioFormat.SpeechAudioFormatInfo(22050, 'Sixteen', 'Mono'); $j = Get-Content -Raw -Encoding UTF8 '{d}/{G['id']}.json' | ConvertFrom-Json; foreach ($x in $j) {{ $s.SetOutputToWaveFile($x.f, $o); $s.Speak($x.t) }}; $s.Dispose()"], check=True)
-    r = []
-    for j in J:
-        with wave.open(j['f']) as w: r.append(np.frombuffer(w.readframes(w.getnframes()), '<i2'))
+    """The recorded sentence of each step, without silence at the ends and equally loud. voice/lines.json says which words each recording holds."""
+    L = json.load(open(f'{VOICE}/lines.json', encoding='utf-8')); os.makedirs(f'{SRC}/voice', exist_ok=True); r = []
+    for i, s in enumerate(G['steps']):
+        k = f'{G["id"]}-{i + 1}'; assert L.get(k) == s['say'], f'{k} has to be recorded again: {s["say"]}'
+        a = np.frombuffer(subprocess.run([FF, '-loglevel', 'error', '-i', f'{VOICE}/{k}.mp3', '-f', 's16le', '-ac', '1', '-ar', str(RATE), '-'], capture_output=True, check=True).stdout, '<i2').astype(float)
+        on = np.flatnonzero(np.abs(a) > 350); a = a[max(0, on[0] - RATE // 20):on[-1] + RATE // 6]; e = np.abs(a); a *= min(3000 / np.sqrt(np.mean(a[e > 350] ** 2)), 29000 / e.max()); r.append(a.astype('int16'))
     return r
 MASK = Image.new('L', (SW * 2, SH * 2), 0); ImageDraw.Draw(MASK).rounded_rectangle([0, 0, SW * 2 - 1, SH * 2 - 1], 32, fill=255); MASK = (np.asarray(MASK.resize((SW, SH), Image.LANCZOS)) / 255.)[:, :, None].astype('float32')
 def load(n): return cv2.resize(cv2.imread(f'{SRC}/{n}'), (2560, 1440), interpolation=cv2.INTER_AREA)
 def pointer(im, x, y, down):
     P = np.array([[0, 0], [0, 34], [8, 27], [14, 41], [20, 38], [14, 25], [25, 25]], float) * (1.05 if down else 1.25) + [x, y]; P = np.round(P * 16).astype('int32'); cv2.fillPoly(im, [P], (22, 18, 16), cv2.LINE_AA, 4); cv2.polylines(im, [P], True, (255, 255, 255), 3, cv2.LINE_AA, 4)
 def make(G):
-    c = T['color'][G['id']]; bgr = rgb(c)[::-1]; A = speak(G); os.makedirs(f'{OUT}/video', exist_ok=True); os.makedirs(f'{OUT}/gif', exist_ok=True); name = f'{OUT}/video/{G["id"]}'; hold = 2.8; dur = [max(3.4, len(a) / 22050 + 1.3) for a in A]; total = hold + sum(dur) + 3.6
-    snd = np.zeros(int(total * 22050) + 22050, 'int16'); t = hold; vtt = ['WEBVTT', '']; ts = lambda x: f'{int(x // 60):02d}:{x % 60:06.3f}'; marks = []
-    for a, d, s in zip(A, dur, G['steps']): i = int((t + .45) * 22050); snd[i:i + len(a)] = a; vtt += [f'{ts(t)} --> {ts(t + d)}', s['say'], '']; marks.append(round(t, 2)); t += d
+    c = T['color'][G['id']]; bgr = rgb(c)[::-1]; A = speak(G); os.makedirs(f'{OUT}/video', exist_ok=True); os.makedirs(f'{OUT}/gif', exist_ok=True); name = f'{OUT}/video/{G["id"]}'; hold = 2.8; dur = [max(3.4, len(a) / RATE + 1.3) for a in A]; total = hold + sum(dur) + 3.6
+    snd = np.zeros(int(total * RATE) + RATE, 'int16'); t = hold; vtt = ['WEBVTT', '']; ts = lambda x: f'{int(x // 60):02d}:{x % 60:06.3f}'; marks = []
+    for a, d, s in zip(A, dur, G['steps']): i = int((t + .45) * RATE); snd[i:i + len(a)] = a; vtt += [f'{ts(t)} --> {ts(t + d)}', s['say'], '']; marks.append(round(t, 2)); t += d
     wav = f'{SRC}/voice/{G["id"]}.wav'
-    with wave.open(wav, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(22050); w.writeframes(snd[:int(total * 22050)].tobytes())
+    with wave.open(wav, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE); w.writeframes(snd[:int(total * RATE)].tobytes())
     open(name + '.vtt', 'w', encoding='utf-8', newline='\n').write('\n'.join(vtt))
-    p = subprocess.Popen([FF, '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', wav, '-c:v', 'libx264', '-preset', 'medium', '-crf', '28', '-tune', 'animation', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '80k', '-movflags', '+faststart', '-shortest', name + '.mp4'], stdin=subprocess.PIPE); put = lambda f: p.stdin.write(f.tobytes())
+    p = subprocess.Popen([FF, '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', wav, '-c:v', 'libx264', '-preset', 'medium', '-crf', '28', '-tune', 'animation', '-pix_fmt', 'yuv420p', '-af', 'loudnorm=I=-16:TP=-1.5', '-ar', str(RATE), '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', '-shortest', name + '.mp4'], stdin=subprocess.PIPE); put = lambda f: p.stdin.write(f.tobytes())
     prev = card(c, G['title'], G['about']); cv2.imwrite(name + '.jpg', cv2.resize(prev, (1280, 720), interpolation=cv2.INTER_AREA), [1, 84])
     for _ in range(int(hold * FPS)): put(prev)
     last, pos = prev, (640., 640.)

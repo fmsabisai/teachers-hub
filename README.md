@@ -392,7 +392,7 @@ npm test               # needs the Firebase CLI, Java 21 or newer, and Chrome or
 
 ### Make the guides again
 
-After a change to the app, the guides are filmed again in the real app with an invented school. The voice needs Windows.
+After a change to the app, the guides are filmed again in the real app with an invented school. The spoken sentences are recordings in `tools/guide/voice`. When a sentence changes, only that one has to be recorded again.
 
 ```
 pip install pillow opencv-python numpy imageio-ffmpeg python-pptx pymupdf segno
