@@ -8,8 +8,9 @@ export const SERVICES = {
     ask: async (key, model, sys, user, max, wantJson) => {
       const send = extra => call(`${GEM}/models/${encodeURIComponent(model)}:generateContent`, { headers: { ...json, 'x-goog-api-key': key }, body: { systemInstruction: { parts: [{ text: sys }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: { temperature: .6, maxOutputTokens: max * 2, ...(wantJson ? { responseMimeType: 'application/json' } : {}), ...extra } } });
       /* Gemini 3 and later think for minutes unless told otherwise. A model that does not know the setting is asked without it. */
-      const brief = +(/^gemini-(\d+)/.exec(model)?.[1] || 0) >= 3 ? { thinkingConfig: { thinkingLevel: 'low' } } : null; let d;
+      const brief = +(/^gemini-(\d+)/.exec(model)?.[1] || 0) >= 3 ? { thinkingConfig: { thinkingLevel: 'low' } } : null; let d; const t0 = Date.now();
       try { d = await send(brief); } catch (e) { if (!brief || e.status !== 400) throw e; d = await send(null); }
+      const n = d.usageMetadata || {}; console.log('gemini', model, Math.round((Date.now() - t0) / 1000) + 's', 'in', n.promptTokenCount, 'thinking', n.thoughtsTokenCount || 0, 'out', n.candidatesTokenCount, d.candidates?.[0]?.finishReason); /* sizes only, never the text */
       return (d.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('');
     },
   },
