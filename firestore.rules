@@ -1,0 +1,59 @@
+rules_version = '2';
+// Teachers Hub. Everybody signs in with Google and waits until the administrator approves them.
+// Learners, marks and lessons are readable by their own teacher only. The administrator cannot open them.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function me() { return request.auth.uid; }
+    function google() { return request.auth != null && request.auth.token.firebase.sign_in_provider == 'google.com'; }
+    // The one permanent administrator, as the SHA-256 of the email address, so that the address is not in the code.
+    function chief() { return google() && request.auth.token.email_verified == true && hashing.sha256(request.auth.token.email).toHexString().lower() == '19a28067a98f257cf148c40cebba7e8b4145e1c9930181ef53c78ab5dc911476'; }
+    function approved() { return google() && exists(/databases/$(db)/documents/users/$(me())) && get(/databases/$(db)/documents/users/$(me())).data.status == 'approved'; }
+    function changed() { return request.resource.data.diff(resource.data).affectedKeys(); }
+    function okName() { return request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 80; }
+
+    match /chief/{x} { allow get: if chief(); }
+
+    match /users/{uid} {
+      allow get: if google() && (me() == uid || chief());
+      allow list: if chief();
+      allow create: if google() && me() == uid && okName() && request.resource.data.email == request.auth.token.email
+        && request.resource.data.keys().hasOnly(['name', 'email', 'status', 'school', 'region', 'at'])
+        && (request.resource.data.status == 'waiting' || (chief() && request.resource.data.status == 'approved'));
+      // A teacher may change the name, school and region that the administrator sees, never the status.
+      allow update: if (google() && me() == uid && changed().hasOnly(['name', 'school', 'region']) && okName())
+        || (chief() && changed().hasOnly(['status']) && request.resource.data.status in ['waiting', 'approved', 'blocked'] && (me() != uid || request.resource.data.status == 'approved'));
+      allow delete: if google() && me() == uid;
+    }
+
+    // School details, logo and signature of one teacher.
+    match /profiles/{uid} {
+      allow get, delete: if google() && me() == uid;
+      allow create, update: if approved() && me() == uid;
+      match /files/{f} { allow get, list, delete: if google() && me() == uid; allow create, update: if approved() && me() == uid && f in ['logo', 'signature']; }
+    }
+
+    function owns() { return google() && resource.data.owner == me(); }
+    function makes() { return approved() && request.resource.data.owner == me(); }
+    match /classes/{id} { allow read: if approved() && owns(); allow create: if makes(); allow update: if makes() && owns(); allow delete: if owns(); }
+    match /schemes/{id} { allow read: if approved() && owns(); allow create: if makes(); allow update: if makes() && owns(); allow delete: if owns(); }
+    match /activities/{id} { allow read: if approved() && owns(); allow create: if makes(); allow update: if makes() && owns(); allow delete: if owns(); }
+    match /plans/{id} { allow read: if approved() && owns(); allow create: if makes(); allow update: if makes() && owns(); allow delete: if owns(); }
+    // One document per class, with the id of the class.
+    function myClass(id) { return getAfter(/databases/$(db)/documents/classes/$(id)).data.owner == me(); }
+    match /assess/{id} { allow read: if approved() && (resource == null || owns()); allow create: if makes() && myClass(id); allow update: if makes() && owns(); allow delete: if owns(); }
+    match /marks/{id} { allow read: if approved() && (resource == null || owns()); allow create: if makes() && myClass(id); allow update: if makes() && owns(); allow delete: if owns(); }
+
+    // Added syllabuses: private to the teacher, or shared with everybody by the administrator.
+    match /syllabi/{id} {
+      allow read: if approved() && (resource.data.shared == true || resource.data.owner == me());
+      allow create: if makes() && (request.resource.data.shared == false || chief());
+      allow update: if makes() && owns() && (request.resource.data.shared == false || chief());
+      allow delete: if owns() || chief();
+    }
+
+    // settings/ai says which services are on. The keys are in secrets/ai: the administrator writes them, only the server reads them.
+    match /settings/{id} { allow read: if approved(); allow write: if chief(); }
+    match /secrets/{id} { allow read: if false; allow write: if chief(); }
+    match /usage/{id} { allow get: if approved() && (resource == null || resource.data.uid == me()); allow list: if chief(); allow write: if false; }
+  }
+}

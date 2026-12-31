@@ -1,0 +1,22 @@
+{
+  "name": "teacher-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lesson plans, activities, assessment plans and marks for Namibian teachers",
+  "scripts": {
+    "start": "node tools/serve.mjs 8099",
+    "test": "node tests/all.mjs"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "@fontsource-variable/jost": "^6.0.1",
+    "@fontsource-variable/roboto": "^6.0.1",
+    "dejavu-fonts-ttf": "^2.37.3",
+    "docx": "^9.23.0",
+    "exceljs": "^4.4.0",
+    "firebase": "^13.5.1",
+    "pdfmake": "^0.3.16",
+    "puppeteer-core": "^26.3.0"
+  }
+}

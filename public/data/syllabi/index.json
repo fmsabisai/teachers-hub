@@ -1,0 +1,2844 @@
+[
+{
+"id": "pre-primary-pre-primary-all-learning-areas",
+"subject": "Pre-Primary (all learning areas)",
+"phase": "Pre-Primary",
+"grades": [
+"0"
+],
+"year": "2015",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/01PrePrimary/01Syllabuses/PP_Syllabuses_English_2015.pdf",
+"quality": "good",
+"count": {
+"0": 193
+}
+},
+{
+"id": "junior-primary-afrikaans-second-language",
+"subject": "Afrikaans Second Language",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/01Afrikaans/AfrikaansSecondLanguagesyllabus.pdf",
+"quality": "good",
+"count": {
+"1": 49,
+"2": 52,
+"3": 55
+}
+},
+{
+"id": "junior-primary-afrikaans-first-language",
+"subject": "Afrikaans First Language",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/01Afrikaans/FirstLanguagesyllabus(Afrikaansversion).pdf",
+"quality": "good",
+"count": {
+"1": 88,
+"2": 98,
+"3": 80
+}
+},
+{
+"id": "junior-primary-arts",
+"subject": "Arts",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "2024",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/02English/JP_ArtsSyllabus(English)2024.pdf",
+"quality": "good",
+"count": {
+"1": 31,
+"2": 33,
+"3": 33
+}
+},
+{
+"id": "junior-primary-english-first-language",
+"subject": "English First Language",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "2024",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/02English/JP_EnglishL1syllabus2024.pdf",
+"quality": "good",
+"count": {
+"1": 76,
+"2": 85,
+"3": 81
+}
+},
+{
+"id": "junior-primary-english-second-language",
+"subject": "English Second Language",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "2024",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/02English/JP_EnglishL2syllabus2024.pdf",
+"quality": "good",
+"count": {
+"1": 57,
+"2": 61,
+"3": 59
+}
+},
+{
+"id": "junior-primary-environmental-studies",
+"subject": "Environmental Studies",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "2024",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/02English/JP_EnvironmentalStudiessyllabus(English)2024.pdf",
+"quality": "good",
+"count": {
+"1": 44,
+"2": 47,
+"3": 50
+}
+},
+{
+"id": "junior-primary-mathematics",
+"subject": "Mathematics",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "2024",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/02English/JP_Mathematicssyllabus(English)2024.pdf",
+"quality": "good",
+"count": {
+"1": 67,
+"2": 91,
+"3": 97
+}
+},
+{
+"id": "junior-primary-physical-education",
+"subject": "Physical Education",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "2024",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/02English/JP_PhysicalEductionsyllabus2024.pdf",
+"quality": "good",
+"count": {
+"1": 43,
+"2": 45,
+"3": 44
+}
+},
+{
+"id": "junior-primary-religious-and-moral-education",
+"subject": "Religious and Moral Education",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "2024",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/02English/JP_ReligiousandMoralEducationsyllabus(English)2024.pdf",
+"quality": "good",
+"count": {
+"1": 9,
+"2": 13,
+"3": 18
+}
+},
+{
+"id": "junior-primary-khoekhoegowab-first-language",
+"subject": "Khoekhoegowab First Language",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/03Khoekhoegowab/FirstLanguageSyllabus(Khoekhoegowabversion).pdf",
+"quality": "partial",
+"count": {
+"1": 145,
+"2": 113,
+"3": 120
+}
+},
+{
+"id": "junior-primary-otjiherero-first-language",
+"subject": "Otjiherero First Language",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/04Otjiherero/FirstLanguagesyllabus(Otjihereroversion).pdf",
+"quality": "good",
+"count": {
+"1": 75,
+"2": 79,
+"3": 76
+}
+},
+{
+"id": "junior-primary-oshikwanyama-first-language",
+"subject": "Oshikwanyama First Language",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/05Oshikwanyama/FirstLanguage(Oshikwanyamaversion).pdf",
+"quality": "good",
+"count": {
+"1": 99,
+"2": 83,
+"3": 79
+}
+},
+{
+"id": "junior-primary-oshindonga-first-language",
+"subject": "Oshindonga First Language",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/06Oshindonga/FirstLanguagesyllabus(Oshindongaversion).pdf",
+"quality": "good",
+"count": {
+"1": 94,
+"2": 115,
+"3": 86
+}
+},
+{
+"id": "junior-primary-rukwangali-first-language",
+"subject": "Rukwangali First Language",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/07Rukwangali/Rukwangali1L2025.pdf",
+"quality": "good",
+"count": {
+"1": 75,
+"2": 79,
+"3": 84
+}
+},
+{
+"id": "junior-primary-rumanyo-first-language",
+"subject": "Rumanyo First Language",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/08Rumanyo/FirstLanguagesyllabus(Rumanyoversion)2025.pdf",
+"quality": "good",
+"count": {
+"1": 77,
+"2": 79,
+"3": 83
+}
+},
+{
+"id": "junior-primary-setswana-first-language",
+"subject": "Setswana First Language",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/10Setswana/FirstLanguagesyllabus(Setswanaversion)2025.pdf",
+"quality": "good",
+"count": {
+"1": 72,
+"2": 74,
+"3": 75
+}
+},
+{
+"id": "junior-primary-thimbukushu-first-language",
+"subject": "Thimbukushu First Language",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/11Thimbukushu/FirstLanguagesyllabus(Thimbukushuversion)2025.pdf",
+"quality": "good",
+"count": {
+"1": 74,
+"2": 87,
+"3": 85
+}
+},
+{
+"id": "junior-primary-juhoansi-first-language",
+"subject": "Juhoansi First Language",
+"phase": "Junior Primary",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/02JuniorPrimary/01Syllabuses/15Juhoansi/FirstLanguagesyllabus(JUHOANSIversion).pdf",
+"quality": "good",
+"count": {
+"1": 79,
+"2": 88,
+"3": 85
+}
+},
+{
+"id": "senior-primary-afrikaans-first-language",
+"subject": "Afrikaans First Language",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/AfrikaansFirstLanguage/SPAfrikaansFirstLanguageSyllabus.pdf",
+"quality": "good",
+"count": {
+"4": 51,
+"5": 66,
+"6": 75,
+"7": 78
+}
+},
+{
+"id": "senior-primary-afrikaans-second-language",
+"subject": "Afrikaans Second Language",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/AfrikaansSecondLanguage/SPAfrikaansL2SyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 49,
+"5": 62,
+"6": 63,
+"7": 67
+}
+},
+{
+"id": "senior-primary-elementary-agriculture",
+"subject": "Elementary Agriculture",
+"phase": "Senior Primary",
+"grades": [
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/Agriculture/SPElementaryAgricultureSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"5": 39,
+"6": 30,
+"7": 52
+}
+},
+{
+"id": "senior-primary-arts",
+"subject": "Arts",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/Arts/SPArtssyllabusOct2025.pdf",
+"quality": "good",
+"count": {
+"4": 32,
+"5": 21,
+"6": 29,
+"7": 34
+}
+},
+{
+"id": "senior-primary-design-and-technology",
+"subject": "Design and Technology",
+"phase": "Senior Primary",
+"grades": [
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/DesignandTechnology/SPDesignandTechnologySyllabus2025.pdf",
+"quality": "good",
+"count": {
+"5": 25,
+"6": 29,
+"7": 38
+}
+},
+{
+"id": "senior-primary-english-first-language",
+"subject": "English First Language",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/EnglishFirstLanguage/SPEnglishL1SyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 59,
+"5": 71,
+"6": 80,
+"7": 82
+}
+},
+{
+"id": "senior-primary-english-second-language",
+"subject": "English Second Language",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/EnglishSecondLanguage/SPEnglishL2syllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 99,
+"5": 95,
+"6": 97,
+"7": 100
+}
+},
+{
+"id": "senior-primary-german-first-language",
+"subject": "German First Language",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/GermanFirstLanguage/SPGermanL1SyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 65,
+"5": 74,
+"6": 82,
+"7": 85
+}
+},
+{
+"id": "senior-primary-home-ecology",
+"subject": "Home Ecology",
+"phase": "Senior Primary",
+"grades": [
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/HomeEcology/SPHomeEcologysyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"5": 28,
+"6": 13,
+"7": 23
+}
+},
+{
+"id": "senior-primary-information-and-communication",
+"subject": "Information and Communication",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/InformationandComunication/SPICSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 18,
+"5": 24,
+"6": 19,
+"7": 22
+}
+},
+{
+"id": "senior-primary-khoekhoegowab-first-language",
+"subject": "Khoekhoegowab First Language",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/KhoekhoegowabFirstLanguage/SPKhoekhoegowabFirstLanguageSyllabusDecember2025.pdf",
+"quality": "partial",
+"count": {
+"4": 27,
+"5": 27,
+"6": 27,
+"7": 27
+}
+},
+{
+"id": "senior-primary-life-skills",
+"subject": "Life Skills",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/Lifeskills/SPLifeSkillsDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 55,
+"5": 55,
+"6": 57,
+"7": 59
+}
+},
+{
+"id": "senior-primary-mathematics",
+"subject": "Mathematics",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/Mathematics/SPMathematicssyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 71,
+"5": 131,
+"6": 107,
+"7": 83
+}
+},
+{
+"id": "senior-primary-natural-science-and-health-education",
+"subject": "Natural Science and Health Education",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/NaturalScienceandHealthEducation/SPNaturalScienceandHealthEducationSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 74,
+"5": 143,
+"6": 161,
+"7": 176
+}
+},
+{
+"id": "senior-primary-oshikwanyama-first-language",
+"subject": "Oshikwanyama First Language",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/OshikwanyamaFirstLanguage/SPOshikwanyamaFirstLanguageSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 43,
+"5": 43,
+"6": 46,
+"7": 45
+}
+},
+{
+"id": "senior-primary-oshindonga-first-language",
+"subject": "Oshindonga First Language",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/OshindongaFirstLanguage/SP_Oshindonga_First_Language_Syllabus.pdf",
+"quality": "good",
+"count": {
+"4": 45,
+"5": 46,
+"6": 48,
+"7": 49
+}
+},
+{
+"id": "senior-primary-otjiherero-first-language",
+"subject": "Otjiherero First Language",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/OtjihereroFirstLanguage/SPOtjihereroFirstLanguagesSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 43,
+"5": 46,
+"6": 47,
+"7": 49
+}
+},
+{
+"id": "senior-primary-physical-education",
+"subject": "Physical Education",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2026",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/PhysicalEducation/SPPEsyllabus26Jan2026.pdf",
+"quality": "good",
+"count": {
+"4": 15,
+"5": 16,
+"6": 24,
+"7": 31
+}
+},
+{
+"id": "senior-primary-religious-and-moral-education",
+"subject": "Religious and Moral Education",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/ReligiousandMoralEducation/SPRMESyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 33,
+"5": 29,
+"6": 56,
+"7": 55
+}
+},
+{
+"id": "senior-primary-rukwangali-first-language",
+"subject": "Rukwangali First Language",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/RukwangaliFirstLanguage/SPRukwangaliFirstLanguageSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 43,
+"5": 45,
+"6": 44,
+"7": 47
+}
+},
+{
+"id": "senior-primary-rumanyo-first-language",
+"subject": "Rumanyo First Language",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/RumanyoFirstLanguage/SPRumanyoFirstLanguagesSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 31,
+"5": 32,
+"6": 34,
+"7": 36
+}
+},
+{
+"id": "senior-primary-setswana-first-language",
+"subject": "Setswana First Language",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/SetswanaFirstLanguage/SPSetswanaFirstLanguageSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 39,
+"5": 42,
+"6": 46,
+"7": 46
+}
+},
+{
+"id": "senior-primary-silozi-first-language",
+"subject": "Silozi First Language",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/SiloziFirstLanguage/SPSiloziFirstLanguageSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 43,
+"5": 43,
+"6": 44,
+"7": 44
+}
+},
+{
+"id": "senior-primary-social-studies",
+"subject": "Social Studies",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2024",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/SocialStudies/SPSocialStudiessyllabus2024Final.pdf",
+"quality": "good",
+"count": {
+"4": 80,
+"5": 107,
+"6": 77,
+"7": 80
+}
+},
+{
+"id": "senior-primary-thimbukushu-first-language",
+"subject": "Thimbukushu First Language",
+"phase": "Senior Primary",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/03SeniorPrimary/ThimbukushuFirstLanguage/SPThimbukushuFirstLanguageDecember2025.pdf",
+"quality": "good",
+"count": {
+"4": 108,
+"5": 110,
+"6": 108,
+"7": 112
+}
+},
+{
+"id": "junior-secondary-accounting",
+"subject": "Accounting",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/Accounting/JSAccountingSyllabusDecembe2025.pdf",
+"quality": "good",
+"count": {
+"8": 54,
+"9": 89
+}
+},
+{
+"id": "junior-secondary-afrikaans-first-language",
+"subject": "Afrikaans First Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/AfrikaansFirstLanguage/JS_AfrikaansL1SyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 81,
+"9": 51
+}
+},
+{
+"id": "junior-secondary-afrikaans-second-language",
+"subject": "Afrikaans Second Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/AfrikaansSecondLanguage/JSAfrikaansL2SyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 83,
+"9": 85
+}
+},
+{
+"id": "junior-secondary-agricultural-science",
+"subject": "Agricultural Science",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/Agriculture/JSAgriculturalScienceSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 84,
+"9": 119
+}
+},
+{
+"id": "junior-secondary-arts",
+"subject": "Arts",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2026",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/ArtsinCulture/JSArtssyllabus2026.pdf",
+"quality": "good",
+"count": {
+"8": 49,
+"9": 55
+}
+},
+{
+"id": "junior-secondary-computer-science",
+"subject": "Computer Science",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/ComputerScience/JSComputerScienceSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 72,
+"9": 99
+}
+},
+{
+"id": "junior-secondary-english-first-language",
+"subject": "English First Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/EnglishFirstLanguage/JS_EnglishL1SyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 75,
+"9": 88
+}
+},
+{
+"id": "junior-secondary-english-second-language",
+"subject": "English Second Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/EnglishSecondLanguage/JS_EnglishL2syllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 82,
+"9": 83
+}
+},
+{
+"id": "junior-secondary-entrepreneurship",
+"subject": "Entrepreneurship",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/Entrepreneurship/JSEntrepreneurshipSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 137,
+"9": 133
+}
+},
+{
+"id": "junior-secondary-fashion-and-fabrics",
+"subject": "Fashion and Fabrics",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/FashionandFabrics/JSFashionandFabricssyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 87,
+"9": 68
+}
+},
+{
+"id": "junior-secondary-french-foreign-language",
+"subject": "French Foreign Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/FrenchForeignLanguage/JS_FrenchForeignLanguageSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 28,
+"9": 35
+}
+},
+{
+"id": "junior-secondary-geography",
+"subject": "Geography",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/Geography/JSGeographyDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 69,
+"9": 81
+}
+},
+{
+"id": "junior-secondary-german-first-language",
+"subject": "German First Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2024",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/GermanFirstLanguage/GermanL1JSSyllabus2024.pdf",
+"quality": "good",
+"count": {
+"8": 86,
+"9": 89
+}
+},
+{
+"id": "junior-secondary-german-foreign-language",
+"subject": "German Foreign Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/GermanForeignLanguage/JS_GermanForeignLanguageSyllabuasDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 29,
+"9": 37
+}
+},
+{
+"id": "junior-secondary-history",
+"subject": "History",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/History/JSHistorysyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 74,
+"9": 129
+}
+},
+{
+"id": "junior-secondary-home-economics",
+"subject": "Home Economics",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/HomeEconomics/JS_Syllabus_HomeEconomics_December2025.pdf",
+"quality": "good",
+"count": {
+"8": 115,
+"9": 110
+}
+},
+{
+"id": "junior-secondary-hospitality",
+"subject": "Hospitality",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/Hospitality/JSHospitalSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 66,
+"9": 64
+}
+},
+{
+"id": "junior-secondary-information-and-communication",
+"subject": "Information and Communication",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/InformationandCommunication/JSInformationandCommunicationSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 38,
+"9": 38
+}
+},
+{
+"id": "junior-secondary-khoekhoegowab-first-language",
+"subject": "Khoekhoegowab First Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/KhoekhoegowabFirstLanguage/JSKhoekhoegowabFirstLanguageSyllabusDecember2025.pdf",
+"quality": "partial",
+"count": {
+"8": 43,
+"9": 43
+}
+},
+{
+"id": "junior-secondary-life-science",
+"subject": "Life Science",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/LifeScience/JSLifeSciencesyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 115,
+"9": 140
+}
+},
+{
+"id": "junior-secondary-life-skills",
+"subject": "Life Skills",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/LifeSkills/JSLifeSkillsDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 90,
+"9": 89
+}
+},
+{
+"id": "junior-secondary-mathematics",
+"subject": "Mathematics",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/Mathematics/JSMathematicsSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 81,
+"9": 64
+}
+},
+{
+"id": "junior-secondary-office-practice",
+"subject": "Office Practice",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/OfficePractice/JSOfficePracticeDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 44,
+"9": 54
+}
+},
+{
+"id": "junior-secondary-oshikwanyama-first-language",
+"subject": "Oshikwanyama First Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/OshikwanyamaFirstLanguage/JSOshikwanyamaFirstLanguageSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 64,
+"9": 58
+}
+},
+{
+"id": "junior-secondary-oshindonga-first-language",
+"subject": "Oshindonga First Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/OshindongaFirstLanguage/JSOshindongaFirstLanguageSyllabuslatest21Nov2025.pdf",
+"quality": "good",
+"count": {
+"8": 38,
+"9": 33
+}
+},
+{
+"id": "junior-secondary-otjiherero-first-language",
+"subject": "Otjiherero First Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/OtjihereroFirstLanguage/JSOtjhereroFirstLanguageSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 52,
+"9": 54
+}
+},
+{
+"id": "junior-secondary-physical-education",
+"subject": "Physical Education",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2026",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/PhysicalEducation/JSPhysicalEducationSyllabusFinal26Jan2026.pdf",
+"quality": "good",
+"count": {
+"8": 67,
+"9": 75
+}
+},
+{
+"id": "junior-secondary-physical-science",
+"subject": "Physical Science",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/PhysicalScience/JSPhysicalScienceSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 171,
+"9": 233
+}
+},
+{
+"id": "junior-secondary-portuguese-foreign-language",
+"subject": "Portuguese Foreign Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/Portuguese/JS_PortugueseForeignLanguageSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 28,
+"9": 35
+}
+},
+{
+"id": "junior-secondary-rukwangali-first-language",
+"subject": "Rukwangali First Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/RukwangaliFirstLanguage/JSRukwangaliFirstLanguageSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 57,
+"9": 57
+}
+},
+{
+"id": "junior-secondary-rumanyo-first-language",
+"subject": "Rumanyo First Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/RumanyoFirstLanguage/JSRumanyoFirstLanguageSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 52,
+"9": 44
+}
+},
+{
+"id": "junior-secondary-setswana-first-language",
+"subject": "Setswana First Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2024",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/SetswanaFirstLanguage/JS_Setswana_FirstLanguage_Syllabus2024.pdf",
+"quality": "good",
+"count": {
+"8": 43,
+"9": 43
+}
+},
+{
+"id": "junior-secondary-silozi-first-language",
+"subject": "Silozi First Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/SiloziFirstLanguage/JSSiloziFirstLanguageSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 48,
+"9": 36
+}
+},
+{
+"id": "junior-secondary-thimbukushu-first-language",
+"subject": "Thimbukushu First Language",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/ThimbukushuFirstLanguage/JSThimbukushuFirstLanguageSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 46,
+"9": 45
+}
+},
+{
+"id": "junior-secondary-visual-arts",
+"subject": "Visual Arts",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/VisualArts/JSVisualArtsSyllabusDecember2025.pdf",
+"quality": "good",
+"count": {
+"8": 19,
+"9": 16
+}
+},
+{
+"id": "junior-secondary-technical-drawing",
+"subject": "Technical Drawing",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/DesignandTechnology/JS_Technical_Drawing_Syllabus2025.pdf",
+"quality": "good",
+"count": {
+"8": 26,
+"9": 29
+}
+},
+{
+"id": "junior-secondary-technical-studies-a",
+"subject": "Technical Studies A",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/DesignandTechnology/JS_Technical_Studies_A_syllabus_2025.pdf",
+"quality": "good",
+"count": {
+"8": 93,
+"9": 93
+}
+},
+{
+"id": "junior-secondary-technical-studies-b",
+"subject": "Technical Studies B",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/DesignandTechnology/JS_Technical_Studies_B_syllabus_2025.pdf",
+"quality": "good",
+"count": {
+"8": 88,
+"9": 108
+}
+},
+{
+"id": "junior-secondary-technical-studies-c",
+"subject": "Technical Studies C",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/DesignandTechnology/JS_Technical_Studies_C_syllabus_2025.pdf",
+"quality": "good",
+"count": {
+"8": 123,
+"9": 119
+}
+},
+{
+"id": "junior-secondary-design-and-technology",
+"subject": "Design and Technology",
+"phase": "Junior Secondary",
+"grades": [
+"8",
+"9"
+],
+"year": "2025",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/04JuniorSecondary/DesignandTechnology/JSDesignandTechnologysyllabus2025.pdf",
+"quality": "good",
+"count": {
+"8": 50,
+"9": 51
+}
+},
+{
+"id": "nssco-accounting",
+"subject": "Accounting",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Accounting/NSSCO_Accounting_syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 199,
+"11": 199
+}
+},
+{
+"id": "nsscas-accounting",
+"subject": "Accounting",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Accounting/NSSCAS_Accounting_syllabus_Final_Nov_2020.pdf",
+"quality": "good",
+"count": {
+"12": 131
+}
+},
+{
+"id": "nsscas-afrikaans-first-language",
+"subject": "Afrikaans First Language",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/AfrikaansFirstLanguage/8166_NSSCAS_Afrikaans_First_Language_Syllabus.pdf",
+"quality": "good",
+"count": {
+"12": 36
+}
+},
+{
+"id": "nssco-afrikaans-second-language",
+"subject": "Afrikaans Second Language",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/AfrikaansSecondLanguage/NSSCO_Afrikaans_Second_Lanuage.pdf",
+"quality": "good",
+"count": {
+"10": 150,
+"11": 150
+}
+},
+{
+"id": "nsscas-afrikaans-second-language",
+"subject": "Afrikaans Second Language",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/AfrikaansSecondLanguage/NSSCAS_AFRIKAANS_L2_Syllabus.pdf",
+"quality": "good",
+"count": {
+"12": 26
+}
+},
+{
+"id": "nssco-agricultural-science",
+"subject": "Agricultural Science",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Agriculture/NSSCO_Agricultural_Science_syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 193,
+"11": 193
+}
+},
+{
+"id": "nsscas-agricultural-science",
+"subject": "Agricultural Science",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Agriculture/8222_NSSCAS_Agricultural_Science_Syllabus_24November2020_final.pdf",
+"quality": "good",
+"count": {
+"12": 125
+}
+},
+{
+"id": "nssco-art-and-design",
+"subject": "Art and Design",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "2026",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/ArtandDesign/NSSCOARTANDDESIGNSYLLABUSOctober2026.pdf",
+"quality": "good",
+"count": {
+"10": 70,
+"11": 70
+}
+},
+{
+"id": "nsscas-art-and-design",
+"subject": "Art and Design",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/ArtandDesign/NSSCAS_Art_and_Design_Syllabus_Final_May_2020.pdf",
+"quality": "good",
+"count": {
+"12": 113
+}
+},
+{
+"id": "nssco-biology",
+"subject": "Biology",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Biology/NSSCO_BIOLOGY_SYLLABUS.pdf",
+"quality": "good",
+"count": {
+"10": 391,
+"11": 391
+}
+},
+{
+"id": "nsscas-biology",
+"subject": "Biology",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Biology/NSSCAS_Biology_signed_off_and_approved_syllabus_26_November_2020.pdf",
+"quality": "good",
+"count": {
+"12": 159
+}
+},
+{
+"id": "nssco-building-studies",
+"subject": "Building Studies",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "2026",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/BuildingStudies/NSSCO_Building_Studies2026.pdf",
+"quality": "good",
+"count": {
+"10": 43,
+"11": 43
+}
+},
+{
+"id": "nssco-business-studies",
+"subject": "Business Studies",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/BusinessStudies/NSSCO_6144_Business_Studies_syllabus_June_2020_final.pdf",
+"quality": "good",
+"count": {
+"10": 146,
+"11": 146
+}
+},
+{
+"id": "nsscas-business-studies",
+"subject": "Business Studies",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/BusinessStudies/NSSCAS_8245_Business_Studies_SyllabusJuly2020Final.pdf",
+"quality": "good",
+"count": {
+"12": 90
+}
+},
+{
+"id": "nssco-chemistry",
+"subject": "Chemistry",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Chemistry/NSSCO_Chemistry_syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 288,
+"11": 288
+}
+},
+{
+"id": "nsscas-chemistry",
+"subject": "Chemistry",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Chemistry/NSSCAS_8224_Chemistry_approved_syllabus_updated_20_November_2020.pdf",
+"quality": "good",
+"count": {
+"12": 213
+}
+},
+{
+"id": "nssco-computer-studies",
+"subject": "Computer Studies",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/ComputerStudies/NSSCO_Computer_Studies_syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 215,
+"11": 215
+}
+},
+{
+"id": "nsscas-computer-science",
+"subject": "Computer Science",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/ComputerStudies/8231_NSSCAS_Computer_Science_syllabus.pdf",
+"quality": "good",
+"count": {
+"12": 105
+}
+},
+{
+"id": "nsscas-design-and-technology",
+"subject": "Design and Technology",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/DesignandTechnology/NSSCAS_Design_and_Technology_Syllabus_Oct_2020_Final.pdf",
+"quality": "good",
+"count": {
+"12": 146
+}
+},
+{
+"id": "nssco-development-studies",
+"subject": "Development Studies",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/DevelopmentStudies/NSSCO_DevelopmentStudies_Syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 102,
+"11": 102
+}
+},
+{
+"id": "nssco-economics",
+"subject": "Economics",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Economics/NSSCO_Economics_Syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 106,
+"11": 106
+}
+},
+{
+"id": "nsscas-economics",
+"subject": "Economics",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Economics/8246_NSSCAS_Economics_syllabus_May_2020_Final.pdf",
+"quality": "good",
+"count": {
+"12": 82
+}
+},
+{
+"id": "nssco-english-first-language",
+"subject": "English First Language",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/EnglishFirstLanguage/NSSCO_6095_English_First_language_Syllabus-Jan2020.pdf",
+"quality": "good",
+"count": {
+"10": 198,
+"11": 198
+}
+},
+{
+"id": "nsscas-english-first-language",
+"subject": "English First Language",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/EnglishFirstLanguage/English_First_Language_NSSCAS_Syllabus.pdf",
+"quality": "good",
+"count": {
+"12": 21
+}
+},
+{
+"id": "nssco-english-second-language",
+"subject": "English Second Language",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/EnglishSecondLanguage/NSSCO_ENGLISH_SECOND_LANGUAGE_SYLLABUS.pdf",
+"quality": "good",
+"count": {
+"10": 220,
+"11": 220
+}
+},
+{
+"id": "nsscas-english-second-language",
+"subject": "English Second Language",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/EnglishSecondLanguage/NSSCAS_English_Second_Language_syllabus_approved_26_October_2020.pdf",
+"quality": "good",
+"count": {
+"12": 24
+}
+},
+{
+"id": "nssco-entrepreneurship",
+"subject": "Entrepreneurship",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Entrepreneurship/NSSCO_Entrepreneurship_Syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 130,
+"11": 130
+}
+},
+{
+"id": "nsscas-entrepreneurship",
+"subject": "Entrepreneurship",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Entrepreneurship/NSSCAS_Entrepreneurship_syllabus_NEACB_Sep_2020.pdf",
+"quality": "good",
+"count": {
+"12": 50
+}
+},
+{
+"id": "nssco-fashion-and-fabrics",
+"subject": "Fashion and Fabrics",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "2026",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/FashionFabrics/6153NSSCOFashionFabricsSyllabus2026.pdf",
+"quality": "good",
+"count": {
+"10": 88,
+"11": 88
+}
+},
+{
+"id": "nssco-geography",
+"subject": "Geography",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Geography/NSSCO_Geography_syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 145,
+"11": 145
+}
+},
+{
+"id": "nsscas-geography",
+"subject": "Geography",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Geography/NSSCAS_Geography_syllabus_approved_May_2020.pdf",
+"quality": "good",
+"count": {
+"12": 93
+}
+},
+{
+"id": "nssco-german-first-language",
+"subject": "German First Language",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "2009",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/GermanFirstLanguage/NSSCO_Syllabuses_FL-GE_Apr2009.pdf",
+"quality": "good",
+"count": {
+"10": 102,
+"11": 102
+}
+},
+{
+"id": "nsscas-german-first-language",
+"subject": "German First Language",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/GermanFirstLanguage/German_First_Language_Syllabus_8168.pdf",
+"quality": "good",
+"count": {
+"12": 26
+}
+},
+{
+"id": "nssco-german-foreign-language",
+"subject": "German Foreign Language",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "2008",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/GermanForeignLanguage/NSSCO_Syllabuses_FO-GE_Aug2008.pdf",
+"quality": "good",
+"count": {
+"10": 80,
+"11": 80
+}
+},
+{
+"id": "nsscas-german-foreign-language",
+"subject": "German Foreign Language",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/GermanForeignLanguage/NSSCAS_German_Foreign_Language_(English)_Syllabus.pdf",
+"quality": "good",
+"count": {
+"12": 27
+}
+},
+{
+"id": "nssco-history",
+"subject": "History",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/History/NSSCO_History_syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 106,
+"11": 106
+}
+},
+{
+"id": "nsscas-history",
+"subject": "History",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/History/NSSCAS_History_approved_syllabus_2020.pdf",
+"quality": "good",
+"count": {
+"12": 39
+}
+},
+{
+"id": "nssco-home-economics",
+"subject": "Home Economics",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/HomeEconomics/NSSCO_HEcon_syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 152,
+"11": 152
+}
+},
+{
+"id": "nssco-hospitality",
+"subject": "Hospitality",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Hospitality/NSSCO_Hospitality_syllabus_March_2020_Final.pdf",
+"quality": "good",
+"count": {
+"10": 80,
+"11": 80
+}
+},
+{
+"id": "nsscas-information-and-communication",
+"subject": "Information and Communication",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2019",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/IC/SS_IC_Syllabus_Gr12_Final_February_2019.pdf",
+"quality": "good",
+"count": {
+"12": 46
+}
+},
+{
+"id": "nssco-information-and-communication",
+"subject": "Information and Communication",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/InformationAndCommunication/NSSCO_SYLLABUS_IC_GR10-11.pdf",
+"quality": "good",
+"count": {
+"10": 107,
+"11": 107
+}
+},
+{
+"id": "nssco-khoekhoegowab-first-language",
+"subject": "Khoekhoegowab First Language",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/KhoekhoegowabFirstLanguage/NSSCO_Khoekhoegowab_FL.pdf",
+"quality": "partial",
+"count": {
+"10": 15,
+"11": 15
+}
+},
+{
+"id": "nsscas-khoekhoegowab-first-language",
+"subject": "Khoekhoegowab First Language",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/KhoekhoegowabFirstLanguage/NSSCAS_Syllabus_Khoekhoegowab_First_Language.pdf",
+"quality": "partial",
+"count": {
+"12": 8
+}
+},
+{
+"id": "nssco-life-skills",
+"subject": "Life Skills",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/LifeSkills/NSSCO_Life_Skills_Syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 107,
+"11": 125
+}
+},
+{
+"id": "nsscas-life-skills",
+"subject": "Life Skills",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/LifeSkills/SeniorSecondaryGrade12_LifeSkillsSyllabus.pdf",
+"quality": "good",
+"count": {
+"12": 80
+}
+},
+{
+"id": "nssco-mathematics",
+"subject": "Mathematics",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "2026",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Mathematics/NSSCOMathematics6131syllabus2026.pdf",
+"quality": "good",
+"count": {
+"10": 145,
+"11": 145
+}
+},
+{
+"id": "nsscas-mathematics",
+"subject": "Mathematics",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Mathematics/8227_NSSCAS_Mathematics_final_updated_20_November_2020.pdf",
+"quality": "good",
+"count": {
+"12": 63
+}
+},
+{
+"id": "nssco-metalwork-and-welding",
+"subject": "Metalwork and Welding",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "2026",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/MetalworkAndWelding/NSSCO_Metalwork_and_Welding _syllabus_2026.pdf",
+"quality": "good",
+"count": {
+"10": 65,
+"11": 65
+}
+},
+{
+"id": "nssco-motor-mechanics",
+"subject": "Motor Mechanics",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "2026",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Motormechanics/NSSCO_Motor_Mechanics_Syllabus_2026.pdf",
+"quality": "good",
+"count": {
+"10": 43,
+"11": 43
+}
+},
+{
+"id": "nssco-office-practice",
+"subject": "Office Practice",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/OfficeAdministrationandKeyboard/NSSCO_Office_Practice_syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 110,
+"11": 110
+}
+},
+{
+"id": "nssco-oshikwanyama-first-language",
+"subject": "Oshikwanyama First Language",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/OshikwanyamaFirstLanguage/NSSCO_Oshikwanyama_First_Language_Syllabus.pdf",
+"quality": "partial",
+"count": {
+"10": 10,
+"11": 10
+}
+},
+{
+"id": "nsscas-oshikwanyama-first-language",
+"subject": "Oshikwanyama First Language",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/OshikwanyamaFirstLanguage/NSSCAS_Oshikwanyama_First_Language_Syllabus_November_2020_Final_edition.pdf",
+"quality": "partial",
+"count": {
+"12": 8
+}
+},
+{
+"id": "nssco-oshindonga-first-language",
+"subject": "Oshindonga First Language",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/OshindongaFirstLanguage/NSSCO_Oshindonga_Syllabus1.pdf",
+"quality": "good",
+"count": {
+"10": 186,
+"11": 186
+}
+},
+{
+"id": "nssco-otjiherero-first-language",
+"subject": "Otjiherero First Language",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/OtjihereroFirstLanguage/NSSCO_Otjiherero_First_Language_Syllabus1.pdf",
+"quality": "partial",
+"count": {
+"10": 22,
+"11": 22
+}
+},
+{
+"id": "nssco-physical-education",
+"subject": "Physical Education",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/PhysicalEducation/PE_SENIORSECONDARYGrades10_11Syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 37,
+"11": 37
+}
+},
+{
+"id": "nssco-physics",
+"subject": "Physics",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/PhysicalScience/NSSCO_Physics_syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 335,
+"11": 335
+}
+},
+{
+"id": "nsscas-physics",
+"subject": "Physics",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Physics/NSSCAS_8225_Physics_syllabus_updated_19_November_2020_SIGNED_OFF.pdf",
+"quality": "good",
+"count": {
+"12": 169
+}
+},
+{
+"id": "nssco-rukwangali-first-language",
+"subject": "Rukwangali First Language",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/RukwangaliFirstLanguage/NSSCO_Rukwangali_L1_Syllabus1.pdf",
+"quality": "partial",
+"count": {
+"10": 24,
+"11": 24
+}
+},
+{
+"id": "nssco-rumanyo-first-language",
+"subject": "Rumanyo First Language",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/RumanyoFirstLanguage/NSSCO_Rumanyo_First_Language_Syllabus1.pdf",
+"quality": "good",
+"count": {
+"10": 185,
+"11": 185
+}
+},
+{
+"id": "nssco-silozi-first-language",
+"subject": "Silozi First Language",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/SiloziFirstLanguage/NSSCO_Silozi_First_Language_Syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 177,
+"11": 177
+}
+},
+{
+"id": "nsscas-silozi-first-language",
+"subject": "Silozi First Language",
+"phase": "NSSCAS",
+"grades": [
+"12"
+],
+"year": "2020",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/SiloziFirstLanguage/SILOZI_NSSCAS_First_Language_Syllabus_FINAL_2020_Jan.pdf",
+"quality": "partial",
+"count": {
+"12": 5
+}
+},
+{
+"id": "nssco-social-studies",
+"subject": "Social Studies",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/SocialStudies/Social_Studies_Syllabus.pdf",
+"quality": "good",
+"count": {
+"10": 388,
+"11": 388
+}
+},
+{
+"id": "nssco-thimbukushu-first-language",
+"subject": "Thimbukushu First Language",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/ThimbukushuFirstLanguage/NSSCO_Thimbukushu_First_Language_Syllabus1.pdf",
+"quality": "good",
+"count": {
+"10": 179,
+"11": 179
+}
+},
+{
+"id": "nssco-woodwork",
+"subject": "Woodwork",
+"phase": "NSSCO",
+"grades": [
+"10",
+"11"
+],
+"year": "2026",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/05SeniorSecondary/Woodwork/NSSCO_Woodwork_syllabus_2026.pdf",
+"quality": "good",
+"count": {
+"10": 27,
+"11": 27
+}
+},
+{
+"id": "inclusive-education-syllabus-agriculture-basic-pre-vocational",
+"subject": "Syllabus Agriculture (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_Agriculture.pdf",
+"quality": "good",
+"count": {
+"": 224
+}
+},
+{
+"id": "inclusive-education-syllabus-bricklaying-basic-pre-vocational",
+"subject": "Syllabus Bricklaying (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_Bricklaying.pdf",
+"quality": "good",
+"count": {
+"": 188
+}
+},
+{
+"id": "inclusive-education-syllabus-communication-deaf-basic-pre-vocational",
+"subject": "Syllabus Communication Deaf (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_CommunicationDeaf.pdf",
+"quality": "good",
+"count": {
+"": 336
+}
+},
+{
+"id": "inclusive-education-syllabus-educare-basic-pre-vocational",
+"subject": "Syllabus Educare (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_Educare.pdf",
+"quality": "good",
+"count": {
+"": 185
+}
+},
+{
+"id": "inclusive-education-syllabus-english-basic-pre-vocational",
+"subject": "Syllabus English (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_English.pdf",
+"quality": "good",
+"count": {
+"": 424
+}
+},
+{
+"id": "inclusive-education-syllabus-entrepreneurship-basic-pre-vocational",
+"subject": "Syllabus Entrepreneurship (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_Entrepreneurship.pdf",
+"quality": "good",
+"count": {
+"": 70
+}
+},
+{
+"id": "inclusive-education-syllabus-fashion-basic-pre-vocational",
+"subject": "Syllabus Fashion (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_Fashion.pdf",
+"quality": "good",
+"count": {
+"": 131
+}
+},
+{
+"id": "inclusive-education-syllabus-food-basic-pre-vocational",
+"subject": "Syllabus Food (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_Food.pdf",
+"quality": "good",
+"count": {
+"": 136
+}
+},
+{
+"id": "inclusive-education-syllabus-hairdressing-basic-pre-vocational",
+"subject": "Syllabus Hairdressing (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_Hairdressing.pdf",
+"quality": "good",
+"count": {
+"": 218
+}
+},
+{
+"id": "inclusive-education-syllabus-housekeeping-basic-pre-vocational",
+"subject": "Syllabus Housekeeping (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_Housekeeping.pdf",
+"quality": "good",
+"count": {
+"": 102
+}
+},
+{
+"id": "inclusive-education-syllabus-ict-basic-pre-vocational",
+"subject": "Syllabus ICT (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_ICT.pdf",
+"quality": "good",
+"count": {
+"": 230
+}
+},
+{
+"id": "inclusive-education-syllabus-numeracy-basic-pre-vocational",
+"subject": "Syllabus Numeracy (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_Numeracy.pdf",
+"quality": "good",
+"count": {
+"": 236
+}
+},
+{
+"id": "inclusive-education-syllabus-office-practice-theory-basic-pre-vocational",
+"subject": "Syllabus Office Practice  Theory (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_OfficepracticeTheory.pdf",
+"quality": "good",
+"count": {
+"": 211
+}
+},
+{
+"id": "inclusive-education-syllabus-plumbing-basic-pre-vocational",
+"subject": "Syllabus Plumbing (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_Plumbing.pdf",
+"quality": "good",
+"count": {
+"": 191
+}
+},
+{
+"id": "inclusive-education-syllabus-welding-basic-pre-vocational",
+"subject": "Syllabus Welding (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_Welding.pdf",
+"quality": "good",
+"count": {
+"": 133
+}
+},
+{
+"id": "inclusive-education-syllabus-woodwork-basic-pre-vocational",
+"subject": "Syllabus Woodwork (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_Woodwork.pdf",
+"quality": "good",
+"count": {
+"": 167
+}
+},
+{
+"id": "inclusive-education-syllabus-work-orientation-basic-pre-vocational",
+"subject": "Syllabus Work Orientation (Basic Pre-vocational)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/BasicPrevoc/Syllabus_Workorientation.pdf",
+"quality": "good",
+"count": {
+"": 107
+}
+},
+{
+"id": "inclusive-education-namibian-sign-language-hearing-impaired-1",
+"subject": "Namibian Sign Language (Hearing impaired)",
+"phase": "Inclusive Education",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "2015",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/HearingImpaired/IE_Hea-JP_Syllabuses_NamibianSign_Apr2015.pdf",
+"quality": "good",
+"count": {
+"1": 48,
+"2": 59,
+"3": 68
+}
+},
+{
+"id": "inclusive-education-namibian-sign-language-hearing-impaired-4",
+"subject": "Namibian Sign Language (Hearing impaired)",
+"phase": "Inclusive Education",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "2015",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/HearingImpaired/IE_Hea-SP_Syllabuses_NamibianSign_Apr2015.pdf",
+"quality": "good",
+"count": {
+"4": 41,
+"5": 35,
+"6": 45,
+"7": 28
+}
+},
+{
+"id": "inclusive-education-written-english-hearing-impaired-1",
+"subject": "Written English (Hearing impaired)",
+"phase": "Inclusive Education",
+"grades": [
+"1",
+"2",
+"3"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/HearingImpaired/Written_English_Grades1_3.pdf",
+"quality": "partial",
+"count": {
+"1": 31,
+"2": 34,
+"3": 4
+}
+},
+{
+"id": "inclusive-education-written-english-hearing-impaired-8",
+"subject": "Written English (Hearing impaired)",
+"phase": "Inclusive Education",
+"grades": [
+"8",
+"9"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/HearingImpaired/Written_English_Grades8_9.pdf",
+"quality": "good",
+"count": {
+"8": 76,
+"9": 75
+}
+},
+{
+"id": "inclusive-education-written-english-hearing-impaired-10",
+"subject": "Written English (Hearing impaired)",
+"phase": "Inclusive Education",
+"grades": [
+"10",
+"11"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/HearingImpaired/Written_English_Grades_10_11.pdf",
+"quality": "good",
+"count": {
+"10": 98,
+"11": 98
+}
+},
+{
+"id": "inclusive-education-written-english-hearing-impaired-4",
+"subject": "Written English (Hearing impaired)",
+"phase": "Inclusive Education",
+"grades": [
+"4",
+"5",
+"6",
+"7"
+],
+"year": "",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/HearingImpaired/Written_English_Grades_4_7.pdf",
+"quality": "good",
+"count": {
+"4": 39,
+"5": 41,
+"6": 27,
+"7": 35
+}
+},
+{
+"id": "inclusive-education-communicative-english-intellectually-impaired-beginners",
+"subject": "Communicative English (Intellectually impaired, beginners)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "2015",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/IntellectuallyImpaired/IE_Int-Be_Syllabuses_CommunicativeEnglish_Apr2015.pdf",
+"quality": "good",
+"count": {
+"": 144
+}
+},
+{
+"id": "inclusive-education-orientation-programme-intellectually-impaired-beginners",
+"subject": "Orientation Programme (Intellectually impaired, beginners)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "2015",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/IntellectuallyImpaired/IE_Int-Be_Syllabuses_OrientationProgramme_Apr2015.pdf",
+"quality": "good",
+"count": {
+"": 533
+}
+},
+{
+"id": "inclusive-education-communicative-english-intellectually-impaired-junior",
+"subject": "Communicative English (Intellectually impaired, junior)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "2015",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/IntellectuallyImpaired/IE_Int-Ju_Syllabuses_CommunicativeEnglish_Apr2015.pdf",
+"quality": "good",
+"count": {
+"": 136
+}
+},
+{
+"id": "inclusive-education-creative-skills-intellectually-impaired-junior",
+"subject": "Creative Skills (Intellectually impaired, junior)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "2015",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/IntellectuallyImpaired/IE_Int-Ju_Syllabuses_CreativeSkills_Apr2015.pdf",
+"quality": "good",
+"count": {
+"": 248
+}
+},
+{
+"id": "inclusive-education-environmental-awareness-intellectually-impaired-junior",
+"subject": "Environmental Awareness (Intellectually impaired, junior)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "2015",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/IntellectuallyImpaired/IE_Int-Ju_Syllabuses_EnvironmentalAwareness_Apr2015.pdf",
+"quality": "good",
+"count": {
+"": 73
+}
+},
+{
+"id": "inclusive-education-numeracy-intellectually-impaired-junior",
+"subject": "Numeracy (Intellectually impaired, junior)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "2015",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/IntellectuallyImpaired/IE_Int-Ju_Syllabuses_Numeracy_Apr2015.pdf",
+"quality": "good",
+"count": {
+"": 92
+}
+},
+{
+"id": "inclusive-education-physical-development-intellectually-impaired-junior",
+"subject": "Physical Development (Intellectually impaired, junior)",
+"phase": "Inclusive Education",
+"grades": [],
+"year": "2015",
+"source": "https://www.nied.edu.na/assets/documents/02Syllabuses/06InclusiveEducation/IntellectuallyImpaired/IE_Int-Ju_Syllabuses_PhysicalDevelopment_Apr2015.pdf",
+"quality": "good",
+"count": {
+"": 119
+}
+}
+]
