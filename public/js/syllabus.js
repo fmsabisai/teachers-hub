@@ -10,8 +10,10 @@ export const gradeName = g => String(g) === '0' ? 'Pre-Primary' : g === '' || g 
 export const forGrade = (l, g) => l.filter(s => s.grades.length ? s.grades.includes(String(g)) : String(g) === '').sort((a, b) => a.subject.localeCompare(b.subject));
 export const themesOf = (s, grade) => s.themes.filter(t => t.grade === String(grade) || t.grade === '' || !s.themes.some(x => x.grade === String(grade)));
 /** One line for each topic: the unit in which lessons and schemes are planned. */
+/** General objectives without repeats: the syllabus tables print the same one again in every row. */
+export const once = l => { const m = new Map(); for (const x of l) { const k = x.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim(); if (k && !m.has(k)) m.set(k, x.replace(/\s*(\.\.\.|…)\s*$/, '')); } return [...m.values()]; };
 export function units(s, grade) {
-  const out = []; themesOf(s, grade).forEach((t, ti) => t.topics.forEach((p, pi) => out.push({ key: `${ti}.${pi}`, theme: t.name, topic: p.name, general: p.groups.flatMap(g => g.g), specific: p.groups.flatMap((g, gi) => g.s.map((x, xi) => ({ id: `${ti}.${pi}.${gi}.${xi}`, text: x.t, subs: x.sub || [], general: g.g }))) }))); return out;
+  const out = []; themesOf(s, grade).forEach((t, ti) => t.topics.forEach((p, pi) => out.push({ key: `${ti}.${pi}`, theme: t.name, topic: p.name, general: once(p.groups.flatMap(g => g.g)), specific: p.groups.flatMap((g, gi) => g.s.map((x, xi) => ({ id: `${ti}.${pi}.${gi}.${xi}`, text: x.t, subs: x.sub || [], general: g.g }))) }))); return out;
 }
 /** Languages teach all skills every week; other subjects go topic by topic. */
 export const parallel = subject => /language|\bsign\b|written english|\bcommunication\b/i.test(subject || '');

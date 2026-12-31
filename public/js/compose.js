@@ -1,5 +1,5 @@
 /* Parts shared by the lesson and activity screens: choosing competencies, and asking the AI services. */
-import { $, $$, esc, field, select, icon, toast, busy } from './ui.js'; import { units, load } from './syllabus.js'; import { connected, askAll } from './ai.js'; import { U, schoolWeeks } from './store.js'; import { str } from './util.js';
+import { $, $$, esc, field, select, icon, toast, busy } from './ui.js'; import { units, load, once } from './syllabus.js'; import { connected, askAll } from './ai.js'; import { U, schoolWeeks } from './store.js'; import { str } from './util.js';
 export const grow = t => { t.style.height = 'auto'; t.style.height = t.scrollHeight + 2 + 'px'; }; export const growAll = r => $$('textarea[data-g]', r).forEach(grow);
 export const area = (k, v, a = '') => `<textarea data-g rows="1" data-f="${k}" ${a}>${esc(Array.isArray(v) ? v.join('\n') : v)}</textarea>`;
 export const lines = t => t.split('\n').map(x => x.trimEnd()).filter(x => x.trim());
@@ -7,7 +7,7 @@ export const lines = t => t.split('\n').map(x => x.trimEnd()).filter(x => x.trim
 export async function picker(root, c, x, date = () => '') {
   let syl = null, list = []; try { if (c.syllabus) { syl = await load(c.syllabus); list = units(syl, c.grade); } } catch (e) { toast('Syllabus not loaded', e.message, true); }
   const has = id => x.specific.some(s => s.id === id), key = s => s.id || s.text; let at = Math.max(0, list.findIndex(u => u.specific.some(s => has(s.id)))); const label = u => [u.theme, u.topic].filter(Boolean).join(': '), count = {}; list.forEach(u => { count[label(u)] = (count[label(u)] || 0) + 1; }); const nth = {}, names = list.map(u => { const l = label(u); if (count[l] < 2) return l; nth[l] = (nth[l] || 0) + 1; return `${l} (part ${nth[l]})`; });
-  const settle = () => { const all = list.flatMap(u => u.specific.filter(s => has(s.id)).map(s => ({ s, u }))); if (all.length) { x.theme = [...new Set(all.map(a => a.u.theme))].join(' / '); x.topic = [...new Set(all.map(a => a.u.topic).filter(Boolean))].join(' / '); x.general = [...new Set(all.flatMap(a => a.s.general))]; } else if (!x.theme) x.theme = c.subject; };
+  const settle = () => { const all = list.flatMap(u => u.specific.filter(s => has(s.id)).map(s => ({ s, u }))); if (all.length) { x.theme = [...new Set(all.map(a => a.u.theme))].join(' / '); x.topic = [...new Set(all.map(a => a.u.topic).filter(Boolean))].join(' / '); x.general = once(all.flatMap(a => a.s.general)); } else if (!x.theme) x.theme = c.subject; };
   const add = s => { if (!has(s.id)) x.specific.push({ id: s.id, text: s.text, subs: s.subs }); };
   const draw = () => {
     const u = list[at]; root.innerHTML = `${list.length ? field('Theme and topic', select('unit', names.map((n, i) => [i, n.length > 110 ? n.slice(0, 108) + '…' : n]), at)) : `<p class="muted">${c.syllabus ? 'This syllabus could not be read.' : 'This class has no syllabus yet. Type the competencies below, or choose a syllabus under Class details.'}</p>`}
