@@ -11,3 +11,10 @@ test('a syllabus as text goes there and back', () => { const s = syl('senior-pri
 test('languages teach every skill each week, other subjects go topic by topic', () => { const n = (id, g, s) => { const r = draft(syl(id), g, s, W).filter(x => x.week === 2); return new Set(r.map(x => x.skill)).size; }; assert.ok(n('senior-primary-english-second-language', 4, 'English Second Language') >= 5); assert.ok(n('senior-primary-design-and-technology', 5, 'Design and Technology') <= 2); });
 test('a topic is finished before the next one starts', () => { const r = draft(syl('senior-primary-design-and-technology'), 5, 'Design and Technology', W).filter(x => x.text !== 'Revision, assessment and feedback'), seen = []; for (const x of r) if (seen.at(-1) !== x.skill) { assert.ok(!seen.includes(x.skill), `${x.skill} comes back in week ${x.week}`); seen.push(x.skill); } });
 test('a general objective is listed once', () => { const u = units(syl('senior-primary-english-first-language'), 4); for (const x of u) assert.equal(new Set(x.general.map(g => g.toLowerCase().replace(/\W+/g, ' ').trim())).size, x.general.length); assert.ok(!u[0].general.some(g => /\.\.\.$/.test(g))); });
+test('Gemini 3 and later is asked to think briefly, with a second try for models that refuse the setting', async () => {
+  const { SERVICES, useFetch } = await import('../functions/services.js'), sent = [], ok = { candidates: [{ content: { parts: [{ text: '{}' }] } }] }; let refuse = false;
+  useFetch(async (u, o) => { const c = JSON.parse(o.body).generationConfig; sent.push(c.thinkingConfig?.thinkingLevel); return refuse && c.thinkingConfig ? new Response('{"error":{"message":"bad setting"}}', { status: 400 }) : new Response(JSON.stringify(ok)); });
+  const go = m => SERVICES.gemini.ask('k', m, 's', 'u', 1000, true);
+  assert.equal(await go('gemini-3.8-flash'), '{}'); await go('gemini-2.5-flash'); refuse = true; assert.equal(await go('gemini-4-flash'), '{}');
+  assert.deepEqual(sent, ['low', undefined, 'low', undefined]); useFetch((...a) => fetch(...a));
+});

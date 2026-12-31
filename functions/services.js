@@ -5,7 +5,13 @@ export const SERVICES = {
   gemini: {
     prefs: [/^gemini-[\d.]+-flash$/, /^gemini-[\d.]+-pro$/, /flash/, /^gemini/],
     models: async key => ((await call(`${GEM}/models?pageSize=200`, { headers: { 'x-goog-api-key': key } })).models || []).filter(m => (m.supportedGenerationMethods || []).includes('generateContent')).map(m => m.name.replace(/^models\//, '')),
-    ask: async (key, model, sys, user, max, wantJson) => { const d = await call(`${GEM}/models/${encodeURIComponent(model)}:generateContent`, { headers: { ...json, 'x-goog-api-key': key }, body: { systemInstruction: { parts: [{ text: sys }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: { temperature: .6, maxOutputTokens: max * 2, ...(wantJson ? { responseMimeType: 'application/json' } : {}) } } }); return (d.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join(''); },
+    ask: async (key, model, sys, user, max, wantJson) => {
+      const send = extra => call(`${GEM}/models/${encodeURIComponent(model)}:generateContent`, { headers: { ...json, 'x-goog-api-key': key }, body: { systemInstruction: { parts: [{ text: sys }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: { temperature: .6, maxOutputTokens: max * 2, ...(wantJson ? { responseMimeType: 'application/json' } : {}), ...extra } } });
+      /* Gemini 3 and later think for minutes unless told otherwise. A model that does not know the setting is asked without it. */
+      const brief = +(/^gemini-(\d+)/.exec(model)?.[1] || 0) >= 3 ? { thinkingConfig: { thinkingLevel: 'low' } } : null; let d;
+      try { d = await send(brief); } catch (e) { if (!brief || e.status !== 400) throw e; d = await send(null); }
+      return (d.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('');
+    },
   },
   openai: {
     prefs: [/^gpt-5(\.\d+)?$/, /^gpt-5/, /^gpt-4\.1$/, /^gpt-4o$/, /^gpt/],
@@ -19,7 +25,7 @@ export const SERVICES = {
   },
 };
 /** Errors carry a kind, so that a teacher reads what to do and never sees a key. */
-export class ServiceError extends Error { constructor(kind, text) { super(text); this.kind = kind; } }
+export class ServiceError extends Error { constructor(kind, text, status = 0) { super(text); this.kind = kind; this.status = status; } }
 let doFetch = (...a) => fetch(...a); export const useFetch = f => { doFetch = f; };
 async function call(url, { headers = {}, body } = {}) {
   let r; try { r = await doFetch(url, { method: body ? 'POST' : 'GET', headers, body: body && JSON.stringify(body), signal: AbortSignal.timeout(280000) }); } catch (e) { throw new ServiceError('unavailable', e.name === 'TimeoutError' ? 'The AI service did not answer in time. Try again, or use another service.' : 'The AI service could not be reached. Try again in a while.'); }
@@ -27,7 +33,7 @@ async function call(url, { headers = {}, body } = {}) {
   if (!r.ok) { const m = String(d?.error?.message || ''); console.warn('service', r.status, m.slice(0, 200));
     if (r.status === 401 || r.status === 403 || /api key not valid/i.test(m)) throw new ServiceError('key', 'The AI service refused the key. The administrator has to check it.');
     if (r.status === 429) throw new ServiceError('busy', 'The AI service has reached its limit for now. Wait a while, or use another service.');
-    throw new ServiceError('unavailable', `The AI service returned an error (${r.status}). Try again, or use another service.`); }
+    throw new ServiceError('unavailable', `The AI service returned an error (${r.status}). Try again, or use another service.`, r.status); }
   if (!d) throw new ServiceError('unavailable', 'The AI service sent an unreadable reply. Try again.'); return d;
 }
 export function pickModel(service, models, current = '') {
