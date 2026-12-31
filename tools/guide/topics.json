@@ -1,0 +1,17 @@
+{
+ "site": "https://teachers-hub-na.web.app",
+ "guide": "https://teachers-hub-na.web.app/guide/",
+ "repo": "https://github.com/fmsabisai/teachers-hub",
+ "color": {"tour": "#2855E8", "start": "#2855E8", "settings": "#0E7C86", "class": "#16835D", "scheme": "#B4540A", "plan": "#7A3FC4", "lesson": "#C2255C", "activity": "#C0392B", "marks": "#1E6FB8", "find": "#4B6A12", "admin": "#3B4657"},
+ "tour": [
+  ["home.png", null, "Teachers Hub brings planning, teaching and marking together in one place."],
+  ["find-01.png", null, "178 NIED syllabuses are built in, from Pre-Primary to AS level."],
+  ["class-09.png", null, "A whole class list comes in from one Excel file."],
+  ["scheme-05.png", null, "The scheme of work for the year is drafted from the syllabus, with the dates."],
+  ["lesson-07.png", null, "The AI writes a first lesson plan. You read it, change it and make it yours."],
+  ["made-activity.png", null, "Every activity comes with its memorandum, and the marks are checked."],
+  ["marks-05.png", null, "Type the marks. Percentages, symbols and averages are worked out for you."],
+  ["made-lesson.png", null, "Print everything as PDF or Word, with the logo of your school."],
+  ["home.png", null, "In the app, only you can open your class lists and marks. Start today."]
+ ]
+}
