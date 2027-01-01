@@ -12,6 +12,9 @@
   "pages": {
     "approvals": "approvals"
   },
+  "hide": [
+    "lessons"
+  ],
   "school": {
     "name": "Okatana Secondary School",
     "region": "Oshana",
