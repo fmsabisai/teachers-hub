@@ -1,6 +1,8 @@
 /* Accounts and saved work. Everything is in Firestore; firestore.rules decides who may read and write it. */
 import { clone } from './util.js'; import { script } from './ui.js'; import { defaultTerms, validTerms, weeks } from './calendar.js'; import { setOwn } from './syllabus.js';
-export const U = { user: null, me: null, chief: false, profile: null, logo: '', signature: '', classes: [], plans: [], activities: [], schemes: {}, assess: {}, marks: {}, syllabi: [], ai: null, users: [], usage: [] };
+export const U = { user: null, me: null, chief: false, profile: null, logo: '', signature: '', classes: [], plans: [], activities: [], schemes: {}, assess: {}, marks: {}, syllabi: [], ai: null, users: [], usage: [], school: null };
+/** An edition inside a school portal sends a term to the principal here, see editions/okatana/store.js. */
+export const review = null;
 const BLANK = clone(U); let au, db, fn, offs = []; const subs = new Set(); export const onChange = f => subs.add(f); const emit = w => subs.forEach(f => f(w));
 const MSG = { 'auth/popup-closed-by-user': 'The Google window was closed before you finished. Try again.', 'auth/cancelled-popup-request': 'The Google window was closed before you finished. Try again.', 'auth/popup-blocked': 'Your browser blocked the Google window. Allow pop-ups for this site and try again.', 'auth/network-request-failed': 'There is no internet connection.', 'permission-denied': 'You have no access to this. Sign out and in again; if it stays, speak to the administrator.', unavailable: 'There is no internet connection. Try again when you are online.' };
 const wrap = f => async (...a) => { try { return await f(...a); } catch (e) { throw Object.assign(Error(MSG[e.code] || e.message), { code: e.code }); } };

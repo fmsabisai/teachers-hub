@@ -10,7 +10,7 @@ const P = {
 };
 export const icon = (n, s = 20) => `<svg class="ic" viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n] || ''}</svg>`;
 /** Name, logo and colour. An edition for one school sets window.TH.brand, see editions/. */
-export const BRAND = { name: 'Teachers Hub', tag: 'Education management platform', logo: '', color: '2855E8', guide: 'guide/', school: null, ...globalThis.TH?.brand };
+export const BRAND = { name: 'Teachers Hub', tag: 'Education management platform', logo: '', color: '2855E8', guide: 'guide/', school: null, portal: false, pages: {}, ...globalThis.TH?.brand };
 export const mark = (s = 28) => BRAND.logo ? `<img class="mark" src="${BRAND.logo}" height="${s}" alt="">` : `<svg viewBox="0 0 60 60" width="${s}" height="${s}" aria-hidden="true"><path fill="#2855E8" d="M4 15.5 40 1v19.500L4 35zM20 39.5 56 25v19.500L20 59z"/></svg>`;
 export const options = (list, cur) => list.map(o => { const [v, t] = Array.isArray(o) ? o : [o, o]; return `<option value="${esc(v)}"${String(v) === String(cur ?? '') ? ' selected' : ''}>${esc(t)}</option>`; }).join('');
 export const field = (label, html, hint = '', cls = '') => `<label class="field ${cls}"><span>${esc(label)}</span>${html}${hint ? `<small>${esc(hint)}</small>` : ''}</label>`;
