@@ -3,6 +3,7 @@ import { clone } from './util.js'; import { defaultTerms, weeks } from './calend
 const seed = window.TH_TEST || {}; const subs = new Set(); export const onChange = f => subs.add(f); const emit = w => subs.forEach(f => f(w));
 export const U = { user: null, me: null, chief: false, profile: null, logo: '', signature: '', classes: [], plans: [], activities: [], schemes: {}, assess: {}, marks: {}, syllabi: [], ai: null, users: [], usage: [] };
 export async function start() { Object.assign(U, { user: { uid: 'u1', email: 'teacher@example.com', displayName: 'Ms A. Example' }, me: { status: 'approved' }, profile: { teacher: 'Ms A. Example', school: 'Example Secondary School', region: 'Oshana', grades: ['8'] }, ...clone(seed) }); setOwn([]); window.__U = U; }
+export const review = window.TH_TEST?.review || null;
 export const signIn = async () => { }, signOut = async () => { };
 export const year = () => 2027; export const calendar = (y = 2027) => defaultTerms(y); export const schoolWeeks = y => weeks(calendar(y).terms);
 export const classById = id => U.classes.find(c => c.id === id), className = c => `${c.subject} ${c.name}`;
