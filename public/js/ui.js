@@ -9,7 +9,9 @@ const P = {
   file: '<path d="M6 3h8l5 5v13H6zM14 3v5h5"/>', download: '<path d="M12 4v11m-5-4.5 5 5 5-5M4 20h16"/>', upload: '<path d="M12 16V5M7 9.500l5-5 5 5M4 20h16"/>', trash: '<path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"/>', shield: '<path d="M12 3 4 6v6c0 5 3.4 8 8 9.5 4.6-1.5 8-4.5 8-9.500V6z"/>', task: '<rect x="4" y="4" width="16" height="17" rx="2"/><path d="M9 3h6v3H9zM8 12l2.5 2.500L16 9.5"/>', alert: '<circle cx="12" cy="12" r="9"/><path d="M12 7.500v5.500M12 16.300v.2"/>', spark: '<path d="M12 3v5M12 16v5M3 12h5M16 12h5M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/>', out: '<path d="M10 4H5v16h5M14 8l4 4-4 4M18 12H9"/>',
 };
 export const icon = (n, s = 20) => `<svg class="ic" viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n] || ''}</svg>`;
-export const mark = (s = 28) => `<svg viewBox="0 0 60 60" width="${s}" height="${s}" aria-hidden="true"><path fill="#2855E8" d="M4 15.5 40 1v19.500L4 35zM20 39.5 56 25v19.500L20 59z"/></svg>`;
+/** Name, logo and colour. An edition for one school sets window.TH.brand, see editions/. */
+export const BRAND = { name: 'Teachers Hub', tag: 'Education management platform', logo: '', color: '2855E8', guide: 'guide/', school: null, ...globalThis.TH?.brand };
+export const mark = (s = 28) => BRAND.logo ? `<img class="mark" src="${BRAND.logo}" height="${s}" alt="">` : `<svg viewBox="0 0 60 60" width="${s}" height="${s}" aria-hidden="true"><path fill="#2855E8" d="M4 15.5 40 1v19.500L4 35zM20 39.5 56 25v19.500L20 59z"/></svg>`;
 export const options = (list, cur) => list.map(o => { const [v, t] = Array.isArray(o) ? o : [o, o]; return `<option value="${esc(v)}"${String(v) === String(cur ?? '') ? ' selected' : ''}>${esc(t)}</option>`; }).join('');
 export const field = (label, html, hint = '', cls = '') => `<label class="field ${cls}"><span>${esc(label)}</span>${html}${hint ? `<small>${esc(hint)}</small>` : ''}</label>`;
 export const input = (id, value = '', a = '') => `<input id="${id}" value="${esc(value)}" ${a}>`;
