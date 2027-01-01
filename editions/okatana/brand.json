@@ -9,6 +9,34 @@
   "theme": "#10294D",
   "guide": "https://teachers-hub-na.web.app/guide/",
   "portal": true,
-  "pages": { "approvals": "approvals" },
-  "school": { "name": "Okatana Secondary School", "region": "Oshana", "logo": "img/crest.png" }
+  "pages": {
+    "approvals": "approvals"
+  },
+  "school": {
+    "name": "Okatana Secondary School",
+    "region": "Oshana",
+    "logo": "img/crest.png"
+  },
+  "letter": {
+    "left": "img/council.png",
+    "right": "img/crest-letter.png",
+    "above": [
+      "Republic of Namibia",
+      "Ministry of Education and Innovation",
+      "Oshana Regional Council  ·  Oshakati Circuit"
+    ],
+    "name": "OKATANA SECONDARY SCHOOL",
+    "motto": "Striving Towards Success",
+    "mottoColor": "8A5A00",
+    "contacts": [
+      "Private Bag 5544, Oshakati",
+      "Tel: 065 221 310",
+      "WhatsApp: +264 81 124 2326",
+      "info@okatanass.com",
+      "www.okatanass.com"
+    ],
+    "note": "All official correspondence should be addressed to the Principal",
+    "ink": "0B2545",
+    "accent": "B8860B"
+  }
 }
