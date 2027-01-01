@@ -101,7 +101,7 @@ NIED prints no record sheet for Grade 10 to 12. There the sheet is made from the
 
 ## 🏫 An edition for one school
 
-`node tools/edition.mjs okatana` writes a complete copy of the app with the name, crest and colours of a school to the folder `okatanasecondaryschool` next to this one. It uses the same accounts and database. The settings are in `editions/okatana`.
+`node tools/edition.mjs okatana ../okatanasecondaryschool/public/hub` writes the copy that runs inside the portal of Okatana Secondary School. It has the crest and colours of the school, and it uses the accounts, classes and database of that portal. `editions/okatana` holds the settings and the files that differ.
 
 ## 🧭 Guides, screen by screen
 
