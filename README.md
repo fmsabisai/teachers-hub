@@ -89,6 +89,20 @@ It opens in the browser of a computer, a tablet or a phone. There is nothing to 
 </tr>
 </table>
 
+## 🗂️ The assessment record sheet of every subject
+
+Under **Record sheets** is the continuous assessment record sheet of each NIED syllabus: the same columns, highest marks and calculations as in the annexe of the syllabus. In a class, the tab **Record sheet** fills it with the learners and their marks.
+
+* Add, rename, move, hide or delete columns. Change what a mark is out of and what it counts.
+* Change the title, school details, paper (A4 or A3), arrangement of the terms, letter size, signatures and the calculation of the year.
+* Print it, or save it as PDF, Word or Excel. The Excel sheet calculates by itself.
+
+NIED prints no record sheet for Grade 10 to 12. There the sheet is made from the examination papers and their weights. The sheets are in `public/js/records-data.js`, and `tests/records.mjs` compares their totals with the totals that NIED printed.
+
+## 🏫 An edition for one school
+
+`node tools/edition.mjs okatana` writes a complete copy of the app with the name, crest and colours of a school to the folder `okatanasecondaryschool` next to this one. It uses the same accounts and database. The settings are in `editions/okatana`.
+
 ## 🧭 Guides, screen by screen
 
 Press a picture to watch the video with sound and to see every step. The school, the learners and the marks are invented.

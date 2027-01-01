@@ -1,0 +1,6 @@
+/* Okatana Secondary School: the navy, blue and gold of the school crest, on top of app.css. */
+:root{--cobalt:#1B4A8A;--cobalt-dark:#10294D;--cobalt-soft:#EAF1F9;--gold:#EAC368}
+.top{border-top:4px solid var(--gold);height:60px}.top .tabs a.on{border-bottom-color:var(--gold)}.rail{top:60px}
+.top .logo .mark{height:42px}.brand-name .mark{height:84px;padding:6px 10px;background:#fff;border-radius:10px}
+.door .brand{background:#10294D;border-right:6px solid var(--gold)}.door .brand li{border-top-color:#2E4A75}
+@media(max-width:900px){.top .tabs{top:60px}.door .brand{border-right:0;border-bottom:6px solid var(--gold)}}

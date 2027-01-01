@@ -16,7 +16,7 @@ test('English Second Language: 100 CA marks a term, with the test on top', () =>
   assert.equal(a.exam.out, 50); assert.equal(b.exam.out, 100);
   assert.equal(b.items.find(i => i.title === 'Longer piece').out, 20); assert.equal(a.items.find(i => i.title === 'Longer piece').out, 10);
 });
-test('other subjects get a starting plan that says it is not from the syllabus', () => { const p = presetFor('History', 9); assert.equal(p.source, 'starter'); assert.equal(sum(p, 1), 100); });
+test('other subjects get a starting plan that says it is not from the syllabus', () => { const p = presetFor('Robotics', 9); assert.equal(p.source, 'starter'); assert.equal(sum(p, 1), 100); });
 test('full marks are 100, half marks are 50', () => {
   for (const [s, g] of [['Design and Technology', 7], ['English Second Language', 4], ['English Second Language', 6]]) { const p = presetFor(s, g);
     assert.equal(yearResult(p, fill(p, i => i.out), p.exam.out).promotion, 100); const h = yearResult(p, fill(p, i => i.out / 2), p.exam.out / 2); assert.equal(h.promotion, 50); assert.equal(h.symbol, 'D'); assert.equal(h.missing, 0); }

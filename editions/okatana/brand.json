@@ -1,0 +1,13 @@
+{
+  "site": "okatanasecondaryschool",
+  "repository": "okatanasecondaryschool",
+  "name": "Okatana Teacher Hub",
+  "tag": "Okatana Secondary School",
+  "description": "Lesson plans, activities, assessment record sheets and marks for the teachers of Okatana Secondary School.",
+  "logo": "img/crest.png",
+  "icon": "img/icon.png",
+  "color": "1B4A8A",
+  "theme": "#10294D",
+  "guide": "https://teachers-hub-na.web.app/guide/",
+  "school": { "name": "Okatana Secondary School", "region": "Oshana", "logo": "img/crest.png" }
+}
