@@ -29,7 +29,7 @@ service cloud.firestore {
     match /profiles/{uid} {
       allow get, delete: if google() && me() == uid;
       allow create, update: if approved() && me() == uid;
-      match /files/{f} { allow get, list, delete: if google() && me() == uid; allow create, update: if approved() && me() == uid && f in ['logo', 'signature']; }
+      match /files/{f} { allow get, list, delete: if google() && me() == uid; allow create, update: if approved() && me() == uid && f in ['logo', 'logo2', 'signature']; }
     }
 
     function owns() { return google() && resource.data.owner == me(); }
